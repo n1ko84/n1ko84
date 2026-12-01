@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/Bruno%20Pixels.gif" width="100%" alt="Pixel art workstation scene" />
+  <img src="assets/banner.jpeg" width="100%" alt="Pixel art workstation scene" />
 </p>
 
 <p align="center">
   <a href="https://n1ko84.github.io/">
-    <img src="assets/banner.jpeg" width="100%" alt="NIKO_OS 2000 — Niko Profile Terminal" />
+    <img src="assets/niko-os-banner.svg" width="100%" alt="NIKO_OS 2000 — Niko Profile Terminal" />
   </a>
 </p>
 
