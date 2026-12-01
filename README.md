@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="" width="100%" alt="Pixel art workstation scene" />
-</p>
 
 <p align="center">
   <a href="https://n1ko84.github.io/">
