@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 278" width="920" height="278" role="img" aria-label="NIKO_OS 2000 Terminal Profile Card — Niko, IT Student, Developer, Networking &amp; 3D">
+  <defs>
+    <linearGradient id="titlebarGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000080" />
+      <stop offset="58%" stop-color="#0d5ea6" />
+      <stop offset="100%" stop-color="#1084d0" />
+    </linearGradient>
+    <linearGradient id="archGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58e1ff" />
+      <stop offset="100%" stop-color="#1793d1" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#c6e626" />
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" fill-opacity="0.028" />
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, 'JetBrains Mono', 'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Space Grotesk', Helvetica, Arial, sans-serif; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+      .cursor { animation: blink 1.1s step-end infinite; }
+      .live-dot { animation: pulse 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Win98 Window Frame -->
+  <rect x="2" y="2" width="916" height="274" rx="4" fill="#c0c0c0" stroke="#111111" stroke-width="2" />
+  <!-- Classic 3D Bevel Highlights -->
+  <line x1="4" y1="4" x2="914" y2="4" stroke="#ffffff" stroke-width="2" />
+  <line x1="4" y1="4" x2="4" y2="272" stroke="#ffffff" stroke-width="2" />
+  <line x1="4" y1="273" x2="916" y2="273" stroke="#5a5a5a" stroke-width="2" />
+  <line x1="915" y1="4" x2="915" y2="273" stroke="#5a5a5a" stroke-width="2" />
+
+  <!-- Active Titlebar -->
+  <rect x="8" y="8" width="904" height="28" fill="url(#titlebarGrad)" />
+  <!-- Mini Terminal Icon -->
+  <rect x="15" y="14" width="16" height="15" fill="#111111" stroke="#dfdfdf" stroke-width="1" />
+  <text x="17" y="25" class="mono" font-size="9" font-weight="700" fill="#39ff74">&gt;_</text>
+  <text x="39" y="26" class="sans" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="0.2">NIKO_OS 2000 — C:\WINDOWS\Terminal.exe (niko@arch)</text>
+
+  <!-- Window Control Buttons (_, [], X) -->
+  <g transform="translate(844, 12)">
+    <rect x="0" y="0" width="20" height="20" fill="#c0c0c0" stroke="#000000" stroke-width="1" />
+    <line x1="1" y1="1" x2="19" y2="1" stroke="#ffffff" stroke-width="1" />
+    <line x1="1" y1="1" x2="1" y2="19" stroke="#ffffff" stroke-width="1" />
+    <rect x="5" y="14" width="10" height="2" fill="#111111" />
+
+    <rect x="22" y="0" width="20" height="20" fill="#c0c0c0" stroke="#000000" stroke-width="1" />
+    <line x1="23" y1="1" x2="41" y2="1" stroke="#ffffff" stroke-width="1" />
+    <line x1="23" y1="1" x2="23" y2="19" stroke="#ffffff" stroke-width="1" />
+    <rect x="27" y="5" width="10" height="10" fill="none" stroke="#111111" stroke-width="1.6" />
+    <line x1="27" y1="6.5" x2="37" y2="6.5" stroke="#111111" stroke-width="2" />
+
+    <rect x="44" y="0" width="20" height="20" fill="#c0c0c0" stroke="#000000" stroke-width="1" />
+    <line x1="45" y1="1" x2="63" y2="1" stroke="#ffffff" stroke-width="1" />
+    <line x1="45" y1="1" x2="45" y2="19" stroke="#ffffff" stroke-width="1" />
+    <line x1="49" y1="5" x2="59" y2="15" stroke="#111111" stroke-width="2" />
+    <line x1="59" y1="5" x2="49" y2="15" stroke="#111111" stroke-width="2" />
+  </g>
+
+  <!-- Sunken Terminal Viewport -->
+  <rect x="10" y="42" width="900" height="202" fill="#0d1117" stroke="#5a5a5a" stroke-width="2" />
+  <rect x="12" y="44" width="896" height="198" fill="url(#scanlines)" />
+
+  <!-- Prompt Line -->
+  <text x="28" y="68" class="mono" font-size="13" fill="#2dd4bf" font-weight="700">niko@arch</text>
+  <text x="100" y="68" class="mono" font-size="13" fill="#8b949e">:~$</text>
+  <text x="129" y="68" class="mono" font-size="13" fill="#e6edf3">neofetch --portfolio</text>
+  <rect x="299" y="56" width="8" height="14" fill="#c6e626" class="cursor" />
+
+  <!-- Left Visual Column: Arch + 3D Wireframe Emblem -->
+  <g transform="translate(36, 86)">
+    <!-- Subtle retro grid frame -->
+    <rect x="0" y="0" width="178" height="138" rx="6" fill="#131922" stroke="#263241" stroke-width="1.5" />
+    <line x1="0" y1="34" x2="178" y2="34" stroke="#1f2937" stroke-width="1" />
+    <line x1="0" y1="68" x2="178" y2="68" stroke="#1f2937" stroke-width="1" />
+    <line x1="0" y1="102" x2="178" y2="102" stroke="#1f2937" stroke-width="1" />
+    <line x1="44" y1="0" x2="44" y2="138" stroke="#1f2937" stroke-width="1" />
+    <line x1="89" y1="0" x2="89" y2="138" stroke="#1f2937" stroke-width="1" />
+    <line x1="134" y1="0" x2="134" y2="138" stroke="#1f2937" stroke-width="1" />
+
+    <!-- Orbit Ring -->
+    <ellipse cx="89" cy="64" rx="64" ry="20" fill="none" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="5 4" transform="rotate(-14 89 64)" opacity="0.65" />
+
+    <!-- Stylized Arch Mountain / Prism -->
+    <polygon points="89,18 128,104 106,104 97,84 81,84 72,104 50,104" fill="url(#archGrad)" />
+    <polygon points="89,18 103,56 89,64 75,56" fill="#e0f7ff" opacity="0.35" />
+
+    <!-- Color Palette Swatches (neofetch style) -->
+    <g transform="translate(26, 117)">
+      <rect x="0" y="0" width="18" height="9" rx="2" fill="#2dd4bf" />
+      <rect x="22" y="0" width="18" height="9" rx="2" fill="#c6e626" />
+      <rect x="44" y="0" width="18" height="9" rx="2" fill="#1793d1" />
+      <rect x="66" y="0" width="18" height="9" rx="2" fill="#ff3366" />
+      <rect x="88" y="0" width="18" height="9" rx="2" fill="#a855f7" />
+      <rect x="110" y="0" width="18" height="9" rx="2" fill="#f59e0b" />
+    </g>
+  </g>
+
+  <!-- Right Column: Identity + Neofetch Info -->
+  <g transform="translate(242, 86)">
+    <!-- Name & Accent Underline -->
+    <text x="0" y="24" class="sans" font-size="28" font-weight="800" fill="#f0f6fc" letter-spacing="-0.5">Hi, I'm Niko</text>
+    <text x="158" y="24" class="mono" font-size="14" font-weight="700" fill="#c6e626">(@n1ko84)</text>
+    <rect x="0" y="33" width="630" height="2" fill="url(#accentGrad)" opacity="0.85" />
+
+    <!-- Tagline -->
+    <text x="0" y="54" class="mono" font-size="12.5" fill="#9fb2c7">IT Student · Software &amp; Web Dev · Networking &amp; Homelab · 3D &amp; Creative</text>
+
+    <!-- Key-Value Columns -->
+    <g class="mono" font-size="12.5">
+      <text x="0" y="79" fill="#2dd4bf" font-weight="700">LOCATION</text>
+      <text x="104" y="79" fill="#e6edf3">Dar es Salaam, Tanzania</text>
+
+      <text x="0" y="99" fill="#2dd4bf" font-weight="700">STUDYING</text>
+      <text x="104" y="99" fill="#e6edf3">Information &amp; Communication Technology (ICT)</text>
+
+      <text x="0" y="119" fill="#2dd4bf" font-weight="700">DAILY OS</text>
+      <text x="104" y="119" fill="#e6edf3">Arch Linux (Hyprland / Wayland) · Fedora · Windows</text>
+
+      <text x="0" y="139" fill="#2dd4bf" font-weight="700">BUILDING</text>
+      <text x="104" y="139" fill="#e6edf3">Willem · NetRack 3D · NIKO_OS 2000 · Proxmox Homelab</text>
+    </g>
+
+    <!-- Status Pill (top right of terminal area) -->
+    <g transform="translate(480, 2)">
+      <rect x="0" y="0" width="150" height="24" rx="12" fill="#102920" stroke="#2dd4bf" stroke-width="1" />
+      <circle cx="16" cy="12" r="4" fill="#c6e626" class="live-dot" />
+      <text x="27" y="16" class="mono" font-size="11" font-weight="700" fill="#e6edf3">OPEN TO COLLABS</text>
+    </g>
+  </g>
+
+  <!-- Classic Win98 Status Bar -->
+  <rect x="10" y="250" width="668" height="18" fill="#c0c0c0" stroke="#808080" stroke-width="1" />
+  <text x="18" y="263" class="mono" font-size="10.5" fill="#111111">Ready — https://n1ko84.github.io  |  Building things from the ground up.</text>
+
+  <rect x="684" y="250" width="124" height="18" fill="#c0c0c0" stroke="#808080" stroke-width="1" />
+  <text x="694" y="263" class="mono" font-size="10.5" fill="#111111">NEOVIM / VS CODE</text>
+
+  <rect x="814" y="250" width="96" height="18" fill="#c0c0c0" stroke="#808080" stroke-width="1" />
+  <text x="826" y="263" class="mono" font-size="10.5" font-weight="700" fill="#000080">BUILD 0084</text>
+</svg>
