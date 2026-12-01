@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpeg" width="100%" alt="Pixel art workstation scene" />
+  <img src="" width="100%" alt="Pixel art workstation scene" />
 </p>
 
 <p align="center">
