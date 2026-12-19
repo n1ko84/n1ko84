@@ -81,7 +81,19 @@ I enjoy working close to the machine — from writing **Java** and **React / Thr
 
 ---
 
-### `04 // Currently Working On`
+### `04 // Certifications`
+
+| Issuer | Certification |
+| :--- | :--- |
+| **AWS** | ![AWS Cloud Computing](https://img.shields.io/badge/AWS-Cloud_Computing-FF9900?style=flat-square&labelColor=0d1117) |
+| **Cisco** | ![Cisco Network Security](https://img.shields.io/badge/Cisco-Network_Security-1BA0D7?style=flat-square&logo=cisco&logoColor=white&labelColor=0d1117) |
+| **Microsoft** | ![Microsoft Python Development](https://img.shields.io/badge/Microsoft-Python_Development-00A4EF?style=flat-square&labelColor=0d1117) |
+| **Google** | ![Google Cybersecurity](https://img.shields.io/badge/Google-Cybersecurity-4285F4?style=flat-square&logo=google&logoColor=white&labelColor=0d1117) ![Google Data Analytics](https://img.shields.io/badge/Google-Data_Analytics-34A853?style=flat-square&logo=google&logoColor=white&labelColor=0d1117) |
+| **IBM** | ![IBM Python, Databases & AI](https://img.shields.io/badge/IBM-Python%2C_Databases_%26_AI-054ADA?style=flat-square&labelColor=0d1117) |
+
+---
+
+### `05 // Currently Working On`
 
 - 🔧 Expanding my **Proxmox + Docker homelab** with self-hosted infrastructure and DNS services
 - 📡 Deepening **network engineering** — CIDR/VLSM subnetting, VLAN segmentation, and router configs
