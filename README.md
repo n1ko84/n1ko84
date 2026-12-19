@@ -19,10 +19,10 @@
 I enjoy working close to the machine — from writing **Java** and **React / Three.js** apps to ricing **Arch Linux + Hyprland**, building homelab services, and configuring multi-subnet networks. Based in **Dar es Salaam, Tanzania**, I learn best by building, breaking, debugging, and shipping real tools.
 
 - 💻 **Junior Developer** studying **Computer Science** in Dar es Salaam, Tanzania
-- 🐧 Daily-driving **Arch Linux + Hyprland** (Wayland), **Fedora**, and **Neovim / VS Code**
+- 🐧 Daily-driving **Arch Linux,mint,win,debian**, **Fedora**, and **Neovim / VS Code**
 - 🌐 Exploring **homelab & self-hosting** setups (**Proxmox**, **Docker**, **Pi-hole**) and networking fundamentals (subnetting, VLANs, router configuration)
-- 💡 Collaborating with a friend on **Willem** — a screen-aware accountability app concept for desktop & mobile
-- 🧊 Building interactive **3D web experiences** and creative tools with **Three.js**, **React**, and **Vite**
+- 💡 Collaborating and working on personal projects soon to drop
+- 🧊 Building interactive **websites**,**3D web experiences** and creative tools with **Three.js**, **React**, and **Vite**
 - 🤝 Open to **internships, collaborations, code reviews**, or a chat about dev, networking & ideas
 
 ---
