@@ -44,23 +44,18 @@ I enjoy working close to the machine — from writing **Java** and **React / Thr
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Willem</strong> <code>★ Currently Building</code><br />
-      Accountability app concept built in collaboration with a friend — Willem watches your screen and nudges you back into focus when you drift.<br /><br />
-      <sub><code>Product</code> <code>Desktop App</code> <code>Mobile</code> <code>UX</code></sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/n1ko84/arch"><strong>Arch + Hyprland Setup</strong></a> <code>Linux / Dotfiles</code><br />
       Full Arch Linux UEFI installation, Wayland Hyprland compositor rice, custom Lua configs, PipeWire audio tuning, and AUR workflow via <code>yay</code>.<br /><br />
       <sub><code>Arch Linux</code> <code>Hyprland</code> <code>Wayland</code> <code>Lua</code> <code>Bash</code></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/n1ko84/ict-inventory-dashboard"><strong>ICT Equipment Inventory</strong></a> <code>Java + SQL</code><br />
       Java &amp; MySQL equipment inventory dashboard with admin/staff login, live search across serial numbers &amp; locations, full CRUD management, and status reports.<br /><br />
       <sub><code>Java</code> <code>Maven</code> <code>MySQL</code> <code>OOP</code></sub>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <a href="https://github.com/n1ko84/pihole-docker"><strong>Pi-hole Docker Homelab</strong></a> <code>Self-Hosting</code><br />
       Network-wide ad blocking, local DNS filtering, and telemetry dashboard deployed with a single <code>docker compose up</code>.<br /><br />
       <sub><code>Docker</code> <code>Pi-hole</code> <code>DNS</code> <code>Homelab</code></sub>
@@ -97,7 +92,7 @@ I enjoy working close to the machine — from writing **Java** and **React / Thr
 
 - 🔧 Expanding my **Proxmox + Docker homelab** with self-hosted infrastructure and DNS services
 - 📡 Deepening **network engineering** — CIDR/VLSM subnetting, VLAN segmentation, and router configs
-- 🧠 Building **Willem** and interactive **3D web tools** ([NetRack 3D](https://github.com/n1ko84/netrack-3d) & [NIKO_OS 2000](https://n1ko84.github.io/))
+- 🧠 Building interactive **3D web tools** ([NetRack 3D](https://github.com/n1ko84/netrack-3d) & [NIKO_OS 2000](https://n1ko84.github.io/))
 
 ---
 
